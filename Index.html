@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sanskar | Ultra Pro Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1c92d2);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+      color: white;
+    }
+
+    @keyframes gradient {
+      0% {background-position: 0%}
+      50% {background-position: 100%}
+      100% {background-position: 0%}
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 30px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+    }
+
+    nav h2 {
+      margin: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+    }
+
+    .container {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .profile {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      margin: 20px;
+      backdrop-filter: blur(10px);
+    }
+
+    .btn {
+      background: white;
+      color: black;
+      padding: 12px 25px;
+      border-radius: 25px;
+      border: none;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    a {
+      color: #00ffff;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.7;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Sanskar 🚀</h2>
+  <div>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<div class="container">
+  <img src="https://via.placeholder.com/120" class="profile">
+  <h1>Hello, I'm Sanskar 👋</h1>
+  <p>Welcome to my Ultra Pro Free Website</p>
+  <button class="btn" onclick="showMessage()">Click Me</button>
+  <p id="msg"></p>
+</div>
+
+<div class="glass">
+  <h2>✨ About Me</h2>
+  <p>I build cool projects, websites and learn new skills 🚀</p>
+</div>
+
+<div class="glass">
+  <h2>📞 Contact Me</h2>
+
+  <p>📧 Email: 
+    <a href="mailto:psanskar150@gmail.com">psanskar150@gmail.com</a>
+  </p>
+
+  <p>📱 Phone: 
+    <a href="tel:9918565070">9918565070</a>
+  </p>
+
+  <p>📸 Instagram: 
+    <a href="https://instagram.com/sanskarpndey93" target="_blank">
+      @sanskarpndey93
+    </a>
+  </p>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/919918565070" target="_blank">💬</a>
+
+<footer>
+  © 2026 Sanskar | Ultra Pro Website 💯
+</footer>
+
+<script>
+  function showMessage() {
+    document.getElementById("msg").innerHTML = "🔥 You are viewing an Ultra Pro Website!";
+  }
+</script>
+
+</body>
+</html>
